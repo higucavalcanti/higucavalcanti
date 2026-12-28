@@ -1,10 +1,11 @@
 # Higor Cavalcanti
 
-Estudante de **Engenharia de Software (UPE)** · Desenvolvedor **Full-Stack** com maior domínio em **Node.js** e **React (JS/TS)**.
+Estudante de **Engenharia de Software (UPE)**, em fase final da graduação, e Desenvolvedor **Full-Stack**, com foco em **Node.js, React, JavaScript e TypeScript**.
 
-- 🔭 **Atualmente:** Aprimorando minhas habilidades em desenvolvimento Full-Stack e explorando novas tecnologias.
-- 💡 **Interesses:** Desenvolvimento web e mobile, qualidade de software, documentação e aplicação de boas práticas de engenharia.
-- 📚 **Estudando:** Manutenção e Evolução de Software, Liderança Técnica, IoT e Inteligência Artificial.
+- 🔭 **Atualmente:** Desenvolvendo meu TCC e aprimorando minhas habilidades em desenvolvimento de software.
+- 💡 **Interesses:** Desenvolvimento web e mobile, arquitetura de software, qualidade e boas práticas de engenharia.
+- 📚 **Explorando:** Inteligência Artificial, novas tecnologias e soluções para desenvolvimento de software.
+- 🚀 **Disponível:** Para oportunidades profissionais na área de tecnologia.
 
 ---
 
