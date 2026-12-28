@@ -12,11 +12,11 @@ Estudante de **Engenharia de Software (UPE)**, em fase final da graduação, e D
 ### 📊 Minhas Estatísticas no GitHub
 
 <div>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=higucavalcanti&show_icons=true&theme=radical&include_all_commits=true&count_private=true&cache_seconds=3600"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=higucavalcanti&layout=compact&langs_count=7&theme=radical&cache_seconds=3600"/>
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=higucavalcanti&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=higucavalcanti&layout=compact&langs_count=7&theme=radical" alt="Linguagens mais utilizadas"/>
 </div>
 <div>
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com?user=higucavalcanti&theme=radical&date_format=j%20M%5B%20Y%5D&locale=pt_BR"/>
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com?user=higucavalcanti&theme=radical&date_format=j%20M%5B%20Y%5D&locale=pt_BR" alt="Sequência de contribuições"/>
 </div>
 
 ---
